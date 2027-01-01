@@ -149,7 +149,7 @@ footer{margin-top:25px}.pageheading{margin-top:32px}
 <button class="tool" id="theme" title="切换主题" aria-label="切换主题"></button>
 <button class="tool" id="write" hidden title="写随笔（仅本地）" aria-label="写随笔"><svg class="icon" viewBox="0 0 24 24"><path d="M13 4H5q-2 0-2 2v13q0 2 2 2h13q2 0 2-2v-8M18 3q1.6-1.6 3.2 0t0 3.2L11 16.4 7 17l.7-4Z"/><path d="m16 5 3 3"/></svg></button>
 </div></div></header>
-<main id="main" tabindex="-1"><div class="hero"><div><h1>随笔<svg class="scribble" viewBox="0 0 78 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6Q14 4 24 5T48 5Q66 3 76 5"/></svg></h1><p>一篇一篇，日子就有了形状。</p><div class="stats">共 1 篇<span>·</span>864 字<span>·</span><button id="order" title="切换时间顺序">时间倒序</button></div></div>
+<main id="main" tabindex="-1"><div class="hero"><div><h1>随笔<svg class="scribble" viewBox="0 0 78 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6Q14 4 24 5T48 5Q66 3 76 5"/></svg></h1><p>鸡鸡猫的胡扯</p><div class="stats">共 1 篇<span>·</span>864 字<span>·</span><button id="order" title="切换时间顺序">时间倒序</button></div></div>
 <svg class="house" viewBox="0 0 244 143" aria-hidden="true">
 <path d="M15 39C1 37 1 15 14 12Q26 9 31 21C43 19 46 38 34 39Z"/>
 <path d="M16 135q18-2 37-.7c27 .8 43-2.7 70-1.8s50 1.9 66 .3q28-1.2 43-1"/>
@@ -227,7 +227,7 @@ function feed(a,page){
  const pages=Math.max(1,Math.ceil(a.length/pageSize));
  page=Math.min(pages,Math.max(1,Number.parseInt(page,10)||1));
  const rows=[...a.filter(p=>p.pin),...a.filter(p=>!p.pin)].slice((page-1)*pageSize,page*pageSize);
- let out='<div class="hero"><div><h1>随笔<svg class="scribble" viewBox="0 0 78 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6Q14 4 24 5T48 5Q66 3 76 5"/></svg></h1><p>一篇一篇，日子就有了形状。</p><div class="stats">'+stats(a)+'<span>·</span><button id="order" title="切换时间顺序">'+(ascending?'时间正序':'时间倒序')+'</button></div></div>'+$('house').innerHTML+'</div>';
+ let out='<div class="hero"><div><h1>随笔<svg class="scribble" viewBox="0 0 78 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6Q14 4 24 5T48 5Q66 3 76 5"/></svg></h1><p>鸡鸡猫的胡扯</p><div class="stats">'+stats(a)+'<span>·</span><button id="order" title="切换时间顺序">'+(ascending?'时间正序':'时间倒序')+'</button></div></div>'+$('house').innerHTML+'</div>';
  if(!rows.length)out+='<p class="empty">这里还没有随笔。</p>';
  const grouped=new Map();
  for(const p of rows){
